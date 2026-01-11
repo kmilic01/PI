@@ -1,0 +1,280 @@
+nav {
+  background-color: #555;
+  color: #fff;
+  padding: 10px 20px;
+  position: relative;
+  width: 100%;
+  box-sizing: border-box; 
+  transition: top 0.5s, background-color 0.5s;
+}
+
+nav.sticky {
+  position: fixed;
+  top: -50px;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  background-color: rgba(85, 85, 85, 0.9);
+  transition: top 0.5s, background-color 0.5s; 
+}
+
+nav.sticky.show {
+  top: 0;
+}
+
+nav.hide {
+  display: none;
+}
+
+nav ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  display: flex;
+}
+
+nav ul li {
+  flex: 1;
+}
+
+nav ul li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  width: 100%;
+}
+
+nav ul li a:hover {
+  background-color: rgb(27, 80, 123);
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: rgb(219, 238, 238);
+}
+
+header {
+  background-image:url("../slike/slika.jpg");
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  padding: 15px 20px;
+  text-align: center;
+}
+
+main {
+  padding: 20px;
+  margin-top: 60px;
+}
+
+.klasa_header {
+  text-shadow: -1px 0 black, 0 1px black, 1px 0 black, 0 -1px black;
+  font-family: sans; color: white;
+}
+
+.content img {
+  float: right;
+  margin-left: 20px;
+  max-width: 510px;
+}
+
+.pojedinacno img {
+  
+  width: 200px;
+  float: left;
+  margin-right: 20px;
+  max-width: 500px;
+}
+
+form {
+  max-width: 600px;
+  margin: 40px auto;
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  font-weight: 600;
+}
+
+label::before {
+  content: '*';
+  color: #c00a27;
+  padding-right: 4px;
+}
+
+input, textarea {
+  padding: 8px 14px;
+  margin: 4px 0 20px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+textarea {
+  min-width: 70%;
+  max-width: 100%;
+  min-height: 100px;
+  max-height: 250px;
+}
+
+footer {
+  width: 100%;
+  background-color: #2c2c2c;
+  padding: 40px 0 10px;
+  color: white;
+}
+
+#footer-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#social-media-list {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-column-gap: 30px;
+}
+
+.social-media-links {
+  width: 60px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  border: 2px solid #999;
+  border-radius: 50%;
+  color: #999;
+  font-size: 24px;
+  transition: all 0.5s ease;
+}
+
+.social-media-links:hover {
+  background-color: #fff;
+  color: #560ac0;
+}
+
+footer h4 {
+  font-size: 32px;
+
+}
+
+#copyright {
+  font-size: 14px;
+  opacity: 0.5;
+  text-align: center;
+}
+
+#copyright strong {
+  line-height: 2em;
+  font-size: 16px;
+}
+
+.posalji-button {
+  display: block;
+  margin: 12px auto;
+  padding: 8px 0px;
+  font-size: 16px;
+  border: 2px solid transparent;
+  background-color: #370ac0;
+  color: white;
+  outline: none;
+  border-radius: 22px;
+  width: 150px;
+  cursor: pointer;
+}
+
+.pp{
+  text-align: center;
+}
+
+#brijuni {
+  display: flex;
+}
+
+#kornati {
+  display: flex;
+}
+
+#krka {
+  display: flex;
+}
+
+#mljet {
+  display: flex;
+}
+
+#paklenica {
+  display: flex;
+}
+
+#plitvickajezera {
+  display: flex;
+}
+
+#risnjak {
+  display: flex;
+}
+
+#sjevernivelebit {
+  display: flex;
+}
+
+@media (max-width: 600px) {
+  nav {
+      display: none;
+  }
+  header {
+      width: 100%;
+     padding:20px;
+      margin-top: 40px;}
+
+   
+
+  #menu-button {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      background-color: #555;
+      color: #fff;
+      padding: 10px;
+      text-align: center;
+      z-index: 1001;
+      cursor: pointer;
+  }
+  .content img {
+      float: none;
+      display: block;
+      margin: 20px auto;
+      max-width: 100%;
+  }
+  nav.show {
+      display: block;
+      position: fixed;
+      top: 40px;
+  }
+  footer {
+      width: 100%;
+      background-color: #2c2c2c;
+    padding:20px;
+      color: white;
+      text-align: center;
+      
+  }
+ 
+}
+
+@media (min-width: 601px) {
+  #menu-button {
+      display: none;
+  }
+}
